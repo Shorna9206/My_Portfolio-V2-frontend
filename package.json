@@ -1,0 +1,12 @@
+{
+  "name": "apu-portfolio-frontend",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix web install && npm --prefix admin install",
+    "dev:web": "npm --prefix web run dev",
+    "dev:admin": "npm --prefix admin run dev",
+    "build:web": "npm --prefix web run build",
+    "build:admin": "npm --prefix admin run build",
+    "build": "npm run build:web && npm run build:admin"
+  }
+}
